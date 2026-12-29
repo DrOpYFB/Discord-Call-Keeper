@@ -31,7 +31,7 @@ async function main() {
     readyClient.user.setPresence({
       activities: [
         {
-          name: "Sustaining Call 24/7 🟢",
+          name: "Keeping the voice chat time alive!",
           type: ActivityType.Custom,
         },
       ],
